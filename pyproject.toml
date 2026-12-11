@@ -1,0 +1,15 @@
+[project]
+name = "internship26"
+version = "0.1.0"
+description = "Research internship project"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "jupyter",
+    "ipykernel",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
